@@ -1,0 +1,47 @@
+set_global_assignment -name VHDL_INPUT_VERSION VHDL_2008
+
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/chip_pool_pkg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ram_pool_pkg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/t80sv/t80sv_all.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/t80sv/t80sv_fleet.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/ay8910sv/ay8910sv.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/ay8910sv/ay8910sv_fleet.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_tables.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_rate.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_eg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_op.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_fp.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/ym3526sv/ym3526sv.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/ym3526sv/ym3526sv_fleet.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/mc68705p3/mc68705p3.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/crtc6845sv/crtc6845sv_all.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/dc_block/dc_block.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/tms320c10/tms320c10.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/toaplan_dsp/toaplan_dsp.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/toaplan_scu/toaplan_scu.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/dispatcher/dsp_prog.sv
+
+set_global_assignment -name SYSTEMVERILOG_FILE Arcade-ToaplanZ80.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/toaplanz80_dispatcher.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/boards/slapfight/sf_rowq.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/boards/slapfight/sf_video.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/boards/slapfight/slapfight_board.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/dispatcher/crtc_sync.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/boards/mjsister/mjsister_board.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/boards/wardner/wd_video.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/boards/wardner/wardner_board.sv
+
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/art/artwork.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/art/art_resample.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/art/png_decode.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/art/inflate.sv
+
+set_global_assignment -name VERILOG_FILE rtl/mister_custom/pause.v
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/mister_custom/pll_switch.sv
+set_global_assignment -name VERILOG_FILE rtl/mister_custom/hiscore.v
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/mister_custom/controllers.sv
+
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ram_rom/dpram_dc.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ram_rom/ddr_rom.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ram_rom/ddr_arb.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ram_rom/rom_rows.sv
